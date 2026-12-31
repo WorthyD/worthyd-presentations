@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "books",
+    "entry": "book-review/slides.md",
+    "title": "Book Review",
+    "description": "Massive list of books developers should read."
+  },
+  {
+    "slug": "providers",
+    "entry": "providers/slides.md",
+    "title": "I Can Provide That",
+    "description": "SkillUp Provider presentation"
+  },
+  {
+    "slug": "demo",
+    "entry": "sprint-demo/slides.md",
+    "title": "Sprint Demo",
+    "description": "Sprint Demos"
+  },
+  {
+    "slug": "skill-up-book-review",
+    "entry": "book-review/skillup.md",
+    "title": "SkillUp Book Review",
+    "description": "SkillUp Book presentation"
+  },
+  {
+    "slug": "skill-up-module-boundaries",
+    "entry": "module-boundaries/slides.md",
+    "title": "Module Boundaries",
+    "description": "SkillUp Module Boundaries presentation"
+  },
+  {
+    "slug": "web-requests",
+    "entry": "web-requests/slides.md",
+    "title": "Web Requests",
+    "description": "Web Requests presentation"
+  },
+  {
+    "slug": "ui",
+    "entry": "ui-libraries/slides.md",
+    "title": "UI Libraries",
+    "description": "Old UI Library talk for RevUnit",
+    "unlisted": true
+  },
+  {
+    "slug": "starter",
+    "entry": "starter/slides.md",
+    "title": "Slidev Starter",
+    "description": "The stock Slidev demo, kept as a syntax reference",
+    "draft": true
+  }
+]

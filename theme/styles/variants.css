@@ -1,0 +1,34 @@
+/* Ported from the reveal.js themes: base.scss, jbh.scss and skillup.scss. */
+:root {
+  --deck-bg: #353535;
+  --deck-color: #fff;
+  --deck-heading-color: #fff;
+  --deck-heading-transform: uppercase;
+  --deck-h2-weight: 500;
+  --deck-h3-color: var(--deck-heading-color);
+  --deck-h3-size: 1.2em;
+  --deck-list-color: inherit;
+  --deck-list-size: inherit;
+  --deck-link: #007dba;
+  --deck-link-hover: #008ed4;
+}
+
+.theme-jbh,
+.theme-skillup {
+  --deck-bg: #fff;
+  --deck-color: #000;
+  --deck-heading-color: #0b4f6c;
+  --deck-h3-size: 1em;
+}
+
+.theme-jbh {
+  --deck-heading-transform: capitalize;
+}
+
+.theme-skillup {
+  --deck-heading-transform: none;
+  --deck-h2-weight: 700;
+  --deck-h3-color: #17b730;
+  --deck-list-color: #898989;
+  --deck-list-size: 30px;
+}

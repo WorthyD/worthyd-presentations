@@ -1,0 +1,694 @@
+{
+  "dev": {
+    "heading": "Dev Books",
+    "groups": {
+      "the-foundational-1-page-book": [
+        {
+          "title": "The Agile Manifesto",
+          "thumb": "am.png",
+          "author": "17 people",
+          "amazon": "https://agilemanifesto.org/",
+          "publishYear": "2001"
+        }
+      ],
+      "one-big-book-to-rule-them-all": [
+        {
+          "title": "Code Complete Vol 2",
+          "thumb": "cc2.jpg",
+          "author": "Steve McConnell",
+          "amazon": "https://www.amazon.com/Code-Complete-Practical-Handbook-Construction/dp/0735619670",
+          "publishYear": "2004"
+        }
+      ],
+      "the-text-books": [
+        {
+          "title": "The Mythical Man Month",
+          "thumb": "mm.jpg",
+          "author": "Frederick Brooks",
+          "amazon": "https://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959/",
+          "publishYear": "1975"
+        },
+        {
+          "title": "Refactoring",
+          "desc": "Improving the Design of Existing Code",
+          "thumb": "r.jpg",
+          "author": "Martin Fowler*, Kent Beck*",
+          "amazon": "https://www.amazon.com/Refactoring-Improving-Existing-Addison-Wesley-Signature-dp-0134757599/dp/0134757599",
+          "publishYear": "1999 / 2018"
+        }
+      ],
+      "code": [
+        {
+          "title": "Code",
+          "desc": "The Hidden Language of Computer Hardware and Software",
+          "thumb": "c.jpg",
+          "author": "Charles Petzold",
+          "amazon": "https://www.amazon.com/Code-Language-Computer-Hardware-Software-dp-0137909101/dp/0137909101/",
+          "publishYear": "2000"
+        }
+      ],
+      "clean": [
+        {
+          "title": "Clean Code",
+          "desc": "A Handbook of Agile Software Craftsmanship",
+          "thumb": "ccode.jpg",
+          "author": "Robert Martin*",
+          "amazon": "https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882",
+          "audible": "https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/B08X8ZXT15",
+          "publishYear": "2008"
+        },
+        {
+          "title": "The Clean Coder",
+          "desc": "Practical Advice for the Professional Programmer",
+          "thumb": "ccode2.jpg",
+          "author": "Robert Martin",
+          "amazon": "https://www.amazon.com/dp/0137081073?ref=emc_s_m_5_i_n",
+          "audible": "https://www.amazon.com/Clean-Coder-Conduct-Professional-Programmers/dp/B08X7MNTCX",
+          "publishYear": "2011"
+        },
+        {
+          "title": "Clean Architecture",
+          "desc": "A Craftsman's Guide to Software Structure and Design",
+          "thumb": "carch.jpg",
+          "author": "Robert Martin",
+          "amazon": "https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164",
+          "audible": "https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/B08X8H5G2J/",
+          "publishYear": "2017"
+        },
+        {
+          "title": "Clean Agile",
+          "desc": "Back to Basics",
+          "thumb": "cagile.jpg",
+          "author": "Robert Martin",
+          "amazon": "https://www.amazon.com/dp/0135781868",
+          "audible": "https://www.amazon.com/Clean-Agile-Back-to-Basics/dp/B08X7FWCZM/",
+          "publishYear": "2019"
+        },
+        {
+          "title": "Clean Craftsmanship",
+          "desc": "Disciplines, Standards, and Ethics",
+          "thumb": "ccraft.jpg",
+          "author": "Robert Martin",
+          "amazon": "https://www.amazon.com/Clean-Craftsmanship-Disciplines-Standards-Ethics/dp/013691571X",
+          "publishYear": "2021"
+        },
+        {
+          "title": "Functional Design",
+          "desc": "Principles, Patterns, and Practices",
+          "thumb": "fd.jpg",
+          "amazon": "https://www.amazon.com/Functional-Design-Principles-Patterns-Practices/dp/0138176396",
+          "author": "Robert Martin",
+          "publishYear": "2023"
+        }
+      ],
+      "more-quality-books": [
+        {
+          "title": "Extreme Programming Explained",
+          "desc": "Embrace Change",
+          "thumb": "ep.jpg",
+          "author": "Kent Beck*, Cynthia Andres",
+          "amazon": "https://www.amazon.com/Extreme-Programming-Explained-Embrace-Change/dp/0321278658",
+          "publishYear": "2004,"
+        },
+        {
+          "title": "The Pragmatic Programmer",
+          "desc": "Your Journey To Mastery",
+          "thumb": "pp.jpg",
+          "author": "David Thomas*, Andrew Hunt",
+          "amazon": "https://www.amazon.com/Pragmatic-Programmer-journey-mastery-Anniversary/dp/0135957052/",
+          "audible": "https://www.amazon.com/Pragmatic-Programmer-Anniversary-Journey-Mastery/dp/B0833FBNHV",
+          "publishYear": "1999, 2019"
+        }
+      ]
+    }
+  },
+  "tech-career": {
+    "heading": "Tech Career Path",
+    "groups": {
+      "the-staff-engineers-path": [
+        {
+          "title": "The Staff Engineer's Path",
+          "desc": "A Guide for Individual Contributors Navigating Growth and Change",
+          "thumb": "staff.jpg",
+          "author": "Tanya Reilly",
+          "amazon": "https://www.amazon.com/Staff-Engineers-Path-Individual-Contributors/dp/1098118731",
+          "audible": "https://www.amazon.com/Staff-Engineers-Path-Individual-Contributors/dp/B0C7SFBXW3",
+          "publishYear": "2022"
+        },
+        {
+          "title": "Staff Engineer",
+          "desc": "Leadership beyond the management track",
+          "thumb": "se.jpg",
+          "author": "Will Larson",
+          "amazon": "https://www.amazon.com/Staff-Engineer-Leadership-beyond-management/dp/1736417916",
+          "audible": "https://www.amazon.com/Staff-Engineer-Leadership-Beyond-Management/dp/B097CNXP89/",
+          "publishYear": "2021"
+        }
+      ],
+      "modern-software-engineering": [
+        {
+          "title": "Modern Software Engineering",
+          "desc": "Doing What Works to Build Better Software Faster",
+          "thumb": "m.jpg",
+          "author": "David Farley",
+          "amazon": "https://www.amazon.com/Modern-Software-Engineering-Discipline-Development/dp/0137314914",
+          "audible": "https://www.amazon.com/Modern-Software-Engineering-Better-Faster/dp/B0BLXCXT3R",
+          "publishYear": "2021"
+        }
+      ]
+    }
+  },
+  "leadership": {
+    "heading": "Tech Leadership Career Path",
+    "groups": {
+      "the-managers-path": [
+        {
+          "title": "The Manager's Path",
+          "desc": "A Guide for Tech Leaders Navigating Growth and Change",
+          "thumb": "mp.jpg",
+          "author": "Camille Fournier",
+          "amazon": "https://www.amazon.com/Managers-Path-Leaders-Navigating-Growth/dp/9352135474/",
+          "audible": "https://www.amazon.com/Managers-Path-Leaders-Navigating-Growth/dp/9352135474/",
+          "publishYear": "2017"
+        }
+      ],
+      "extreme-ownership": [
+        {
+          "title": "Extreme Ownership",
+          "desc": "How U.S. Navy SEALs Lead and Win",
+          "thumb": "eo.jpg",
+          "author": "Jocko Willink, Leif Babin",
+          "amazon": "https://www.amazon.com/Extreme-Ownership-Paperback-ISBN-978-1250270962/dp/B096RJM5L7",
+          "audible": "https://www.amazon.com/Extreme-Ownership-audiobook/dp/B015TM0RM4/",
+          "publishYear": "2015"
+        }
+      ],
+      "team-topologies": [
+        {
+          "title": "Team Topologies",
+          "desc": "Organizing Business and Technology Teams for Fast Flow",
+          "thumb": "tt.jpg",
+          "author": "Matthew Skelton, Manuel Pais",
+          "amazon": "https://www.amazon.com/Team-Topologies-Organizing-Business-Technology/dp/1942788819",
+          "audible": "https://www.amazon.com/Team-Topologies-Organizing-Business-Technology/dp/B07VWYNGCQ",
+          "publishYear": "2019"
+        }
+      ],
+      "start-with-why-series": [
+        {
+          "title": "Start with Why",
+          "desc": "How Great Leaders Inspire Everyone to Take Action",
+          "thumb": "sww.jpg",
+          "author": "Simon Sinek",
+          "amazon": "https://www.amazon.com/Start-Why-Leaders-Inspire-Everyone/dp/1591846447/",
+          "audible": "https://www.amazon.com/Start-with-Why-Simon-Sinek-audiobook/dp/B074VF6ZLM/",
+          "publishYear": "2009"
+        },
+        {
+          "title": "Leaders Eat Last",
+          "desc": "Why Some Teams Pull Together and Others Don't",
+          "thumb": "lel.jpg",
+          "author": "Simon Sinek",
+          "amazon": "https://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/1591848016",
+          "audible": "https://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/B084D1NZGL",
+          "publishYear": "2014"
+        },
+        {
+          "title": "Find Your Why",
+          "desc": "A Practical Guide for Discovering Purpose for You and Your Team",
+          "thumb": "fyw.jpg",
+          "author": "Simon Sinek, David Mead, Peter Docker",
+          "amazon": "https://www.amazon.com/Find-Your-Why-Practical-Discovering/dp/0143111728",
+          "audible": "https://www.amazon.com/Find-Your-Why-audiobook/dp/B074F33DYD",
+          "publishYear": "2017"
+        }
+      ],
+      "the-coaching-habit": [
+        {
+          "title": "The Coaching Habit",
+          "desc": "Say Less, Ask More & Change the Way You Lead Forever",
+          "thumb": "ch.jpg",
+          "author": "Michael Bungay Stanier",
+          "amazon": "https://www.amazon.com/Coaching-Habit-Less-Change-Forever-dp-1989603610/dp/1989603610",
+          "audible": "https://www.amazon.com/The-Coaching-Habit-audiobook/dp/B01HH7IORO/",
+          "publishYear": "1905?!? 2016"
+        }
+      ],
+      "some-war-books": [
+        {
+          "title": "The Art of War",
+          "thumb": "aow.jpg",
+          "author": "Sun Tzu",
+          "amazon": "https://www.amazon.com/Art-War-Sun-Tzu/dp/1599869772",
+          "publishYear": "5th century BC"
+        },
+        {
+          "title": "On War",
+          "thumb": "ow.jpg",
+          "author": "Carl Von Clausewitz",
+          "amazon": "https://www.amazon.com/War-Carl-von-Clausewitz/dp/0691018545",
+          "publishYear": "1832"
+        }
+      ],
+      "team-of-rivals": [
+        {
+          "title": "Team of Rivals",
+          "desc": "The Political Genius of Abraham Lincoln",
+          "thumb": "tor.jpg",
+          "author": "Doris Kearns Goodwin",
+          "amazon": "https://www.amazon.com/Team-Rivals-Political-Abraham-Lincoln/dp/0743270754",
+          "audible": "https://www.amazon.com/Team-of-Rivals-audiobook/dp/B00518Z5DS",
+          "publishYear": "2006"
+        }
+      ]
+    }
+  },
+  "teamwork": {
+    "heading": "Teamwork and Process",
+    "groups": {
+      "the-goal": [
+        {
+          "title": "The Goal",
+          "desc": "A Process of Ongoing Improvement",
+          "thumb": "g.jpg",
+          "author": "Eliyahu Goldratt",
+          "amazon": "https://www.amazon.com/Goal-Process-Ongoing-Improvement/dp/0884271951",
+          "audible": "https://www.amazon.com/The-Goal-audiobook/dp/B00IFGGDA2",
+          "publishYear": "1984"
+        }
+      ],
+      "the-goal-spinoffs": [
+        {
+          "title": "The Phoenix Project",
+          "desc": "A Novel about IT, DevOps, and Helping Your Business Win",
+          "thumb": "pp2.jpg",
+          "author": "Gene Kim, Kevin Behr, George Spafford",
+          "amazon": "https://www.amazon.com/Phoenix-Project-DevOps-Helping-Business/dp/1942788290/",
+          "audible": "https://www.amazon.com/The-Phoenix-Project-audiobook/dp/B00VATFAMI",
+          "publishYear": "2013"
+        },
+        {
+          "title": "The Unicorn Project",
+          "desc": "A Novel about Developers, Digital Disruption, and Thriving in the Age of Data",
+          "thumb": "up.jpg",
+          "author": "Gene Kim,",
+          "amazon": "https://www.amazon.com/Unicorn-Project-Developers-Disruption-Thriving-ebook/dp/B082XJPDBB",
+          "audible": "https://www.amazon.com/The-Unicorn-Project-Gene-Kim-audiobook/dp/B0812C82T9",
+          "publishYear": "2019"
+        },
+        {
+          "title": "The DevOps Handbook",
+          "desc": "How to Create World-Class Agility, Reliability, and Security in Technology Organizations",
+          "thumb": "doh.jpg",
+          "author": "Gene Kim, Patrick Debois, John Willis, Jez Humble, John Allspaw",
+          "amazon": "https://www.amazon.com/DevOps-Handbook-World-Class-Reliability-Organizations-ebook/dp/B09G2GS39R/",
+          "audible": "https://www.amazon.com/DevOps-Handbook-Second-World-Class-Organizations/dp/B09L56CT6N",
+          "publishYear": "2016"
+        }
+      ],
+      "team-geek": [
+        {
+          "title": "Team Geek",
+          "desc": "A Software Developer's Guide to Working Well with Others",
+          "thumb": "tg.jpg",
+          "author": "Brian Fitzpatrick, Ben Collins-Sussman",
+          "publishYear": "2012"
+        },
+        {
+          "title": "Debugging Teams",
+          "desc": "Better Productivity through Collaboration",
+          "thumb": "dt.jpg",
+          "author": "Brian Fitzpatrick, Ben Collins-Sussman",
+          "amazon": "https://www.amazon.com/Debugging-Teams-Productivity-through-Collaboration/dp/1491932058",
+          "publishYear": "2015"
+        }
+      ],
+      "ux-book-disguised-as-a-dev-book": [
+        {
+          "title": "The Inmates Are Running the Asylum",
+          "desc": "Why High Tech Products Drive Us Crazy and How to Restore the Sanity",
+          "thumb": "iara.jpg",
+          "author": "Alan Cooper",
+          "amazon": "https://www.amazon.com/Inmates-Are-Running-Asylum-Products-dp-0672326140/dp/0672326140",
+          "publishYear": "1999"
+        }
+      ],
+      "scrum": [
+        {
+          "title": "Scrum",
+          "desc": "The Art of Doing Twice the Work in Half the Time",
+          "thumb": "s.jpg",
+          "author": "Jeff Sutherland*",
+          "amazon": "https://www.amazon.com/Scrum-Doing-Twice-Work-Half/dp/1847941109",
+          "audible": "https://www.amazon.com/Scrum-audiobook/dp/B00NHZ6PPE",
+          "publishYear": "2015"
+        }
+      ],
+      "proof-devops-works": [
+        {
+          "title": "Accelerate",
+          "desc": "The Science of Lean Software and DevOps: Building and Scaling High Performing Technology Organizations",
+          "thumb": "a.jpg",
+          "author": "Nicole Forsgren PhD, Jez Humble, Gene Kim",
+          "amazon": "https://www.amazon.com/Accelerate-Software-Performing-Technology-Organizations/dp/1942788339",
+          "audible": "https://www.amazon.com/Accelerate-Building-Performing-Technology-Organizations/dp/B07BMBYHXL/",
+          "publishYear": "2018"
+        }
+      ],
+      "security-books": [
+        {
+          "title": "Cybersecurity First Principles",
+          "desc": "A Reboot of Strategy and Tactics",
+          "author": "Rick Howard",
+          "thumb": "cyber.jpg",
+          "amazon": "https://www.amazon.com/Cybersecurity-First-Principles-Strategy-Tactics/dp/1394173083/",
+          "audible": "https://www.amazon.com/Cybersecurity-First-Principles-Strategy-Tactics/dp/B0CBVSX2H2",
+          "publishYear": "2023"
+        },
+        {
+          "title": "The Cuckoo's Egg",
+          "desc": "Tracking a Spy Through the Maze of Computer Espionage",
+          "author": "Cliff Stoll",
+          "thumb": "cuckoo.jpg",
+          "amazon": "https://www.amazon.com/Cuckoos-Egg-Tracking-Computer-Espionage/dp/1416507787/",
+          "audible": "https://www.amazon.com/Cuckoos-Egg-Tracking-Computer-Espionage/dp/B0845PM1M5",
+          "publishYear": "1989"
+        }
+      ],
+      "kevin-mitnick-books": [
+        {
+          "title": "The Art of Invisibility",
+          "desc": "The World's Most Famous Hacker Teaches You How to Be Safe in the Age of Big Brother and Big Data",
+          "author": "Kevin Mitnick",
+          "thumb": "invis.jpg",
+          "amazon": "https://www.amazon.com/Art-Invisibility-Worlds-Teaches-Brother/dp/0316380520",
+          "audible": "https://www.amazon.com/The-Art-of-Invisibility-audiobook/dp/B01NC39SM6",
+          "publishYear": "2017"
+        },
+        {
+          "title": "Ghost in the Wires",
+          "desc": "My Adventures as the World's Most Wanted Hacker",
+          "author": "Kevin Mitnick",
+          "thumb": "ghost.jpg",
+          "amazon": "https://www.amazon.com/Ghost-Wires-Adventures-Worlds-Wanted-ebook/dp/B0047Y0F0K",
+          "audible": "https://www.amazon.com/Ghost-in-Wires-audiobook/dp/B005HBO3BY",
+          "publishYear": "2011"
+        }
+      ],
+      "social-engineering-second-edition": [
+        {
+          "title": "Social Engineering, Second Edition",
+          "desc": "The Science of Human Hacking",
+          "author": "Christopher Hadnagy",
+          "thumb": "see.jpg",
+          "amazon": "https://www.amazon.com/Social-Engineering-Science-Human-Hacking/dp/111943338X",
+          "audible": "https://www.amazon.com/Social-Engineering-Second-Science-Hacking/dp/B07NS53TKR",
+          "publishYear": "2019"
+        },
+        {
+          "title": "The Web Application Hacker's Handbook",
+          "desc": "Finding and Exploiting Security Flaws",
+          "author": "Dafydd Stuttard",
+          "thumb": "wahh.jpg",
+          "amazon": "https://www.amazon.com/Web-Application-Hackers-Handbook-Exploiting/dp/1118026470",
+          "publishYear": "2011"
+        }
+      ]
+    }
+  },
+  "life": {
+    "heading": "Tech Life Books",
+    "groups": {
+      "how-to-win-friends-influence-people": [
+        {
+          "title": "How to Win Friends & Influence People",
+          "thumb": "hwf.jpg",
+          "author": "Dale Carnegie",
+          "amazon": "https://www.amazon.com/How-Win-Friends-Influence-People/dp/8183227899",
+          "audible": "https://www.amazon.com/How-Win-Friends-Influence-People/dp/B0006IU7JK",
+          "publishYear": "1936"
+        }
+      ],
+      "cal-newport": [
+        {
+          "title": "Deep Work",
+          "desc": "Rules for Focused Success in a Distracted World",
+          "thumb": "dw.jpg",
+          "author": "Cal Newport",
+          "amazon": "https://www.amazon.com/NEW-Deep-Work-Focused-Success-Distracted/dp/B09VQ2WZ4Y",
+          "audible": "https://www.amazon.com/Deep-Work-Cal-Newport-audiobook/dp/B0189PVAWY",
+          "publishYear": "2013"
+        },
+        {
+          "title": "Digital Minimalism",
+          "desc": "Choosing a Focused Life in a Noisy World",
+          "thumb": "dm.jpg",
+          "author": "Cal Newport",
+          "amazon": "https://www.amazon.com/Digital-Minimalism-Choosing-Focused-Noisy/dp/0525536515",
+          "audible": "https://www.amazon.com/Digital-Minimalism-Cal-Newport-audiobook/dp/B07LGDY5PC",
+          "publishYear": "2019"
+        },
+        {
+          "title": "Slow Productivity",
+          "desc": "The Lost Art of Accomplishment Without Burnout",
+          "thumb": "sp.jpg",
+          "author": "Cal Newport",
+          "amazon": "https://www.amazon.com/Slow-Productivity-Accomplishment-Without-Burnout/dp/024165291X",
+          "audible": "https://www.amazon.com/Slow-Productivity-Accomplishment-Without-Burnout/dp/B0CB96H3M4",
+          "publishYear": "2024"
+        }
+      ],
+      "building-habits": [
+        {
+          "title": "7 Habits of Highly Effective People",
+          "thumb": "7h.jpg",
+          "author": "Steven Covey",
+          "amazon": "https://www.amazon.com/Habits-Highly-Effective-People-Powerful/dp/1982137274",
+          "audible": "https://www.amazon.com/Habits-Highly-Effective-People-Anniversary/dp/B086DD5KSJ/",
+          "publishYear": "1990"
+        },
+        {
+          "title": "Atomic Habits",
+          "desc": "An Easy & Proven Way to Build Good Habits & Break Bad Ones",
+          "thumb": "ah.jpg",
+          "author": "James Clear",
+          "amazon": "https://www.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299/",
+          "audible": "https://www.amazon.com/Atomic-Habits-James-Clear-audiobook/dp/B07RFSSYBH",
+          "publishYear": "2018"
+        },
+        {
+          "title": "Smarter Better Faster",
+          "desc": "The Secrets of Being Productive in Life and Business",
+          "thumb": "smf.jpg",
+          "author": "Charles Duhigg",
+          "amazon": "https://www.amazon.com/Smarter-Faster-Better-Transformative-Productivity/dp/0812983599",
+          "audible": "https://www.amazon.com/Smarter-Faster-Better-audiobook/dp/B017WRCV0A/",
+          "publishYear": "2016"
+        }
+      ],
+      "quiet": [
+        {
+          "title": "Quiet",
+          "desc": "The Power of Introverts in a World That Can't Stop Talking",
+          "thumb": "q.jpg",
+          "author": "Susan Cain",
+          "amazon": "https://www.amazon.com/Quiet-Power-Introverts-World-Talking/dp/0307352153",
+          "audible": "https://www.amazon.com/Quiet-Susan-Cain-audiobook/dp/B00714PZMQ",
+          "publishYear": "2013"
+        }
+      ],
+      "never-split-the-difference": [
+        {
+          "title": "Never Split the Difference",
+          "desc": "Negotiating as if Your Life Depended on It",
+          "thumb": "nsd.jpg",
+          "author": "Chris Voss",
+          "amazon": "https://www.amazon.com/Never-Split-Difference-Negotiating-Depended/dp/1847941486",
+          "audible": "https://www.amazon.com/Never-Split-Difference-audiobook/dp/B01COR1GM2",
+          "publishYear": "2016"
+        }
+      ],
+      "financial-literacy-books": [],
+      "boundaries": [
+        {
+          "title": "Boundaries",
+          "desc": "When to Say Yes, How to Say No To Take Control of Your Life",
+          "thumb": "b.jpg",
+          "author": "Henry Cloud",
+          "amazon": "https://www.amazon.com/Boundaries-Updated-Expanded-When-Control/dp/0310351804",
+          "audible": "https://www.amazon.com/Boundaries-When-Take-Control-Your/dp/B072C64V1L",
+          "publishYear": "1992"
+        }
+      ],
+      "the-obstacle-is-the-way": [
+        {
+          "title": "The Obstacle is the Way",
+          "desc": "The Ancient Art of Turning Trials into Triumph",
+          "thumb": "oiw.jpg",
+          "author": "Ryan Holiday",
+          "amazon": "https://www.amazon.com/Obstacle-Way-Ancient-Adversity-Advantage/dp/1781251495",
+          "audible": "https://www.amazon.com/Obstacle-Way-Timeless-Turning-Triumph/dp/B0BT53FNVH",
+          "publishYear": "2014"
+        }
+      ],
+      "marie-kondo": [
+        {
+          "title": "The Life-Changing Magic of Tidying Up",
+          "desc": "The Japanese Art of Decluttering and Organizing",
+          "thumb": "tidy.jpg",
+          "author": "Marie Kondo",
+          "amazon": "https://www.amazon.com/Life-Changing-Magic-Tidying-Decluttering-Organizing/dp/1607747308",
+          "audible": "https://www.amazon.com/Life-Changing-Magic-Tidying-Decluttering-Organizing/dp/B00RC3ZGN4",
+          "publishYear": "2014"
+        },
+        {
+          "title": "Spark Joy",
+          "desc": "An Illustrated Master Class on the Art of Organizing and Tidying Up",
+          "thumb": "sj.jpg",
+          "author": "Marie Kondo",
+          "amazon": "https://www.amazon.com/Spark-Joy-Illustrated-Organizing-Changing/dp/1607749726",
+          "audible": "https://www.amazon.com/Spark-Joy-Marie-Kondo-audiobook/dp/B017WSRCGC",
+          "publishYear": "2016"
+        }
+      ],
+      "listen-like-you-mean-it": [
+        {
+          "title": "Listen Like You Mean It",
+          "desc": "Reclaiming the Lost Art of True Connection",
+          "thumb": "l.jpg",
+          "author": "Ximena Vengoechea",
+          "amazon": "https://www.amazon.com/Listen-Like-You-Mean-Reclaiming/dp/0593087054",
+          "audible": "https://www.amazon.com/Listen-Like-You-Mean-Reclaiming/dp/B08D6ZP4F1",
+          "publishYear": "2021"
+        }
+      ],
+      "invisible-women": [
+        {
+          "title": "Invisible Women",
+          "desc": "Data Bias in a World Designed for Men",
+          "thumb": "i.jpg",
+          "author": "Caroline Criado Perez",
+          "amazon": "https://www.amazon.com/Invisible-Women-Data-World-Designed/dp/1419735217",
+          "audible": "https://www.amazon.com/Invisible-Women-audiobook/dp/B07RCZ69GP/",
+          "publishYear": "2021"
+        }
+      ],
+      "build": [
+        {
+          "title": "Build",
+          "desc": "An Unorthodox Guide to Making Things Worth Making",
+          "thumb": "build.jpg",
+          "author": "Tony Fadell",
+          "amazon": "https://www.amazon.com/Build-Unorthodox-Guide-Making-Things/dp/0063046067",
+          "audible": "https://www.amazon.com/Build-Unorthodox-Guide-Making-Things/dp/B09CF2YB6Z",
+          "publishYear": "2022"
+        },
+        {
+          "title": "Ask Your Developer",
+          "desc": "How to Harness the Power of Software Developers and Win in the 21st Century",
+          "thumb": "ayd.jpg",
+          "author": "Jeff Lawson",
+          "amazon": "https://www.amazon.com/Ask-Your-Developer-Software-Developers/dp/0063018292/",
+          "audible": "https://www.amazon.com/Ask-Your-Developer-Software-Developers/dp/B083XL677V",
+          "publishYear": "2021"
+        }
+      ]
+    }
+  },
+  "fun": {
+    "heading": "\"Fun\" books video games and comradery",
+    "groups": {
+      "the-expurgation-of-maniac-mansion-for-the-nintendo-entertainment-system": [
+        {
+          "title": "The Expurgation of Maniac Mansion for the Nintendo Entertainment System",
+          "amazon": "https://www.crockford.com/maniac.html",
+          "thumb": "mmaniac.png",
+          "author": "Douglas Crockford"
+        },
+        {
+          "title": "Blood, Sweat and Pixels",
+          "desc": "The Triumphant, Turbulent Stories Behind How Video Games Are Made",
+          "thumb": "bsp.jpg",
+          "author": "Jason Schreier",
+          "amazon": "https://www.amazon.com/Blood-Sweat-Pixels-Triumphant-Turbulent/dp/0062651234",
+          "audible": "https://www.amazon.com/Blood-Sweat-and-Pixels-audiobook/dp/B0731MCF1R",
+          "publishYear": "2017"
+        },
+        {
+          "title": "Press Reset",
+          "desc": "Ruin and Recovery in the Video Game Industry",
+          "thumb": "pr.jpg",
+          "author": "Jason Schreier",
+          "amazon": "https://www.amazon.com/Press-Reset-Recovery-Video-Industry-ebook/dp/B08HLR61MG",
+          "audible": "https://www.amazon.com/Press-Reset-Recovery-Video-Industry/dp/B08NTTVPJS",
+          "publishYear": "2021"
+        },
+        {
+          "title": "Boss Fight Books",
+          "desc": "33 books on classic video game development",
+          "thumb": "ctrigger.jpg",
+          "amazon": "https://bossfightbooks.com/",
+          "publishYear": "2014 - Present"
+        },
+        {
+          "title": "Masters of Doom",
+          "desc": "How Two Guys Created an Empire and Transformed Pop Culture",
+          "thumb": "mod.jpg",
+          "author": "David Kishner",
+          "amazon": "https://www.amazon.com/Masters-Doom-Created-Transformed-Culture/dp/0812972155",
+          "audible": "https://www.amazon.com/Masters-of-Doom-David-Kushner-audiobook/dp/B008KGXM6A",
+          "publishYear": "2004"
+        },
+        {
+          "title": "Doom Guy",
+          "desc": "Life in First Person",
+          "thumb": "dg.jpg",
+          "author": "John Romero",
+          "amazon": "https://www.amazon.com/Doom-Guy-Life-First-Person/dp/141975811X",
+          "audible": "https://www.amazon.com/Doom-Guy-Life-First-Person/dp/B0C47N4ZWB",
+          "publishYear": "2023"
+        },
+        {
+          "title": "Band of Brothers",
+          "author": "Stephen E. Ambrose",
+          "amazon": "https://www.amazon.com/Band-Brothers-Regiment-Airborne-Normandy/dp/1501179403/"
+        },
+        {
+          "title": "Beyond Band of Brothers",
+          "author": "Dick Winters, Cole C. Kingseed",
+          "amazon": "https://www.amazon.com/Beyond-Band-Brothers-Memoirs-Winters/dp/0425213757"
+        },
+        {
+          "title": "Parachute Infantry",
+          "author": "David Kenyon Webster, Stephen E. Ambrose",
+          "amazon": "https://www.amazon.com/Parachute-Infantry-American-Paratroopers-Memoir/dp/0385336497"
+        },
+        {
+          "title": "Brothers in Battle, Best of Friends",
+          "author": "William Guarnere, Edward Heffron, Robyn Post",
+          "amazon": "https://www.amazon.com/Brothers-Battle-Best-Friends-Paratroopers/dp/0425224368"
+        },
+        {
+          "title": "Hang Tough",
+          "author": "Erik Dor, Jared Frederick",
+          "amazon": "https://www.amazon.com/Hang-Tough-Letters-Artifacts-Winters/dp/1682619176"
+        },
+        {
+          "title": "Helmet for My Pillow",
+          "author": "Robert Leckie",
+          "amazon": "https://www.amazon.com/Helmet-My-Pillow-Parris-Pacific/dp/107062117X"
+        },
+        {
+          "title": "Red Blood, Black Sand: from Boot Camp to Iwo Jima",
+          "author": "Chuck Tatum",
+          "amazon": "https://www.amazon.com/Red-Blood-Black-Sand-Alongside/dp/0425257428"
+        },
+        {
+          "title": "With the Old Breed",
+          "author": "Eugene B. Sledge",
+          "amazon": "https://www.amazon.com/Old-Breed-At-Peleliu-Okinawa/dp/0891419063/"
+        }
+      ]
+    }
+  }
+}

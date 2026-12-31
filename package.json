@@ -1,0 +1,20 @@
+{
+  "name": "worthyd-presentations",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/run.mjs dev",
+    "build": "node scripts/build.mjs",
+    "preview": "sirv dist --port 4173 --dev",
+    "export": "node scripts/run.mjs export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.19.0",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest",
+    "vue": "^3.5.33"
+  },
+  "devDependencies": {
+    "sirv-cli": "^3.0.1"
+  }
+}

@@ -1,0 +1,48 @@
+[build]
+publish = "dist"
+command = "npm run build"
+
+[build.environment]
+NODE_VERSION = "24"
+
+[[redirects]]
+from = "/.well-known/*"
+to = "/.well-known/:splat"
+status = 200
+
+# Links from the reveal.js site looked like /<theme>/<deck>
+
+[[redirects]]
+from = "/:theme/books"
+to = "/books/?theme=:theme"
+status = 301
+
+[[redirects]]
+from = "/:theme/providers"
+to = "/providers/?theme=:theme"
+status = 301
+
+[[redirects]]
+from = "/:theme/demo"
+to = "/demo/?theme=:theme"
+status = 301
+
+[[redirects]]
+from = "/:theme/skill-up-book-review"
+to = "/skill-up-book-review/?theme=:theme"
+status = 301
+
+[[redirects]]
+from = "/:theme/skill-up-module-boundaries"
+to = "/skill-up-module-boundaries/?theme=:theme"
+status = 301
+
+[[redirects]]
+from = "/:theme/web-requests"
+to = "/web-requests/?theme=:theme"
+status = 301
+
+[[redirects]]
+from = "/:theme/ui"
+to = "/ui/?theme=:theme"
+status = 301

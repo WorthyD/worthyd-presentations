@@ -1,0 +1,41 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/:theme/books",
+      "destination": "/books/?theme=:theme",
+      "permanent": true
+    },
+    {
+      "source": "/:theme/providers",
+      "destination": "/providers/?theme=:theme",
+      "permanent": true
+    },
+    {
+      "source": "/:theme/demo",
+      "destination": "/demo/?theme=:theme",
+      "permanent": true
+    },
+    {
+      "source": "/:theme/skill-up-book-review",
+      "destination": "/skill-up-book-review/?theme=:theme",
+      "permanent": true
+    },
+    {
+      "source": "/:theme/skill-up-module-boundaries",
+      "destination": "/skill-up-module-boundaries/?theme=:theme",
+      "permanent": true
+    },
+    {
+      "source": "/:theme/web-requests",
+      "destination": "/web-requests/?theme=:theme",
+      "permanent": true
+    },
+    {
+      "source": "/:theme/ui",
+      "destination": "/ui/?theme=:theme",
+      "permanent": true
+    }
+  ]
+}

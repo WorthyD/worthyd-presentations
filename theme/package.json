@@ -1,0 +1,18 @@
+{
+  "name": "slidev-theme-worthyd",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "keywords": ["slidev-theme", "slidev"],
+  "slidev": {
+    "colorSchema": "light",
+    "defaults": {
+      "canvasWidth": 1244,
+      "aspectRatio": "16/9",
+      "routerMode": "hash",
+      "transition": "slide-left",
+      "drawings": { "persist": false },
+      "fonts": { "provider": "none", "sans": "Helvetica, Arial", "mono": "source-code-pro, Menlo, Monaco, Consolas" }
+    }
+  }
+}
